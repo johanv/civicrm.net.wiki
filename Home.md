@@ -1,3 +1,6 @@
+:exclamation: This is my personal clone of the project. Please refer to the original:
+https://github.com/Chirojeugd-Vlaanderen/civicrm.net
+
 # civicrm.net
 
 This project enables access to the CiviCRM API from a .NET application through [Windows communciation Foundation](https://msdn.microsoft.com/en-us/library/ms731082%28v=vs.110%29.aspx).
